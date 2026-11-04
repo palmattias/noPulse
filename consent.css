@@ -25,3 +25,16 @@ body {
   overflow: auto !important;
   position: static !important;
 }
+
+/* The publishers' own stylesheets now lock via the class Sourcepoint puts
+ * on <html> (`.sp-message-open body { position: fixed !important; ... }`
+ * and `.sp-message-open { height: 100vh !important }`). Those selectors
+ * outrank the bare `html, body` rule above, so match them with one more
+ * type selector to win on specificity. */
+html.sp-message-open,
+html.sp-message-open body {
+  overflow: auto !important;
+  position: static !important;
+  height: auto !important;
+  width: auto !important;
+}
