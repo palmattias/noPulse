@@ -16,6 +16,7 @@ The extension covers these sites and any of their subdomains:
 - `finn.no`
 - `bt.no` (Bergens Tidende — `bergens-tidende.no` redirects here)
 - `ta.no` (Telemarksavisa — Amedia, different ad stack from the others)
+- `tek.no` (Schibsted, same consent wall as VG)
 
 It applies four layers of filtering:
 

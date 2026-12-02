@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "noPulse",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Blocks tracking and advertising on Norwegian news sites while keeping functional requests intact.",
   "minimum_chrome_version": "111",
   "permissions": [
@@ -17,6 +17,7 @@
     "*://*.bt.no/*",
     "*://*.bergens-tidende.no/*",
     "*://*.ta.no/*",
+    "*://*.tek.no/*",
     "*://*.appnexus.com/*",
     "*://*.adnxs.com/*",
     "*://*.adnxs-simple.com/*",
@@ -61,7 +62,8 @@
         "*://*.finn.no/*",
         "*://*.bt.no/*",
         "*://*.bergens-tidende.no/*",
-        "*://*.ta.no/*"
+        "*://*.ta.no/*",
+        "*://*.tek.no/*"
       ],
       "js": ["content.js"],
       "css": ["consent.css"],
